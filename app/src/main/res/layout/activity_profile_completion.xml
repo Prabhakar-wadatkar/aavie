@@ -1,0 +1,300 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white"
+    android:padding="24dp">
+    
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:scrollbars="none">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <!-- Header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:gravity="center_vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Profile completion:"
+                    android:textStyle="bold"
+                    android:textColor="@color/black"
+                    android:textSize="14sp"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=" 10%"
+                    android:textStyle="bold"
+                    android:textColor="#5E35B1"
+                    android:textSize="14sp"/>
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="0dp"
+                    android:layout_weight="1"/>
+
+                <TextView
+                    android:id="@+id/btnSkip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Skip"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="14sp"/>
+            </LinearLayout>
+
+            <!-- Progress Bar -->
+            <ProgressBar
+                android:id="@+id/progressBar"
+                style="?android:attr/progressBarStyleHorizontal"
+                android:layout_width="match_parent"
+                android:layout_height="8dp"
+                android:progress="10"
+                android:progressTint="#B2DFDB"
+                android:backgroundTint="#F0F0F0"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- Success Check -->
+            <ImageView
+                android:layout_width="80dp"
+                android:layout_height="80dp"
+                android:src="@drawable/ic_check_circle"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="16dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="VOICE SAMPLE SUBMITTED SUCCESSFULLY"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:gravity="center"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginBottom="32dp"/>
+
+            <!-- Section 1 -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_card_white"
+                android:elevation="0dp"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="LET US KNOW MORE ABOUT YOU!"
+                    android:gravity="center"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"/>
+
+                <!-- Form Rows -->
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_folder" android:layout_marginEnd="12dp" app:tint="#9E9E9E"/>
+                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Occupation" android:textColor="@color/text_secondary"/>
+                    <Spinner android:id="@+id/spinnerOccupation" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_otp_box" android:padding="8dp"/>
+                </LinearLayout>
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_heart" android:layout_marginEnd="12dp" app:tint="#9E9E9E"/>
+                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Relationship" android:textColor="@color/text_secondary"/>
+                    <Spinner android:id="@+id/spinnerRelationship" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_otp_box" android:padding="8dp"/>
+                </LinearLayout>
+
+                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_school" android:layout_marginEnd="12dp" app:tint="#9E9E9E"/>
+                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Education" android:textColor="@color/text_secondary"/>
+                    <Spinner android:id="@+id/spinnerEducation" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_otp_box" android:padding="8dp"/>
+                </LinearLayout>
+
+                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:gravity="center_vertical" android:layout_marginBottom="12dp">
+                    <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_blood" android:layout_marginEnd="12dp" app:tint="#9E9E9E"/>
+                    <TextView android:layout_width="100dp" android:layout_height="wrap_content" android:text="Blood Group*" android:textColor="@color/text_secondary"/>
+                    <Spinner android:id="@+id/spinnerBlood" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@drawable/bg_otp_box" android:padding="8dp"/>
+                </LinearLayout>
+
+                 <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="More details about you! (It's all secret between us!)"
+                    android:gravity="center"
+                    android:textColor="@color/teal_accent"
+                    android:textSize="10sp"
+                    android:layout_marginVertical="16dp"/>
+
+            </LinearLayout>
+
+             <!-- Section 2: Tags -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="#FAFAFA"
+                android:padding="16dp"
+                android:orientation="vertical"
+                android:layout_marginBottom="16dp">
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="ABOUT ME"
+                    android:gravity="center"
+                    android:textColor="@color/text_secondary"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:layout_marginBottom="16dp"/>
+
+                 <com.google.android.material.chip.ChipGroup
+                    android:id="@+id/chipGroupAbout"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    app:singleSelection="false">
+                    
+                    <com.google.android.material.chip.Chip
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Compassionate"
+                        android:checkable="true"/>
+                     <com.google.android.material.chip.Chip
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Dependable"
+                        android:checkable="true"/>
+                     <com.google.android.material.chip.Chip
+                        style="@style/Widget.MaterialComponents.Chip.Entry"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Independent"
+                        android:checkable="true"/>
+
+                </com.google.android.material.chip.ChipGroup>
+            </LinearLayout>
+
+
+            <!-- Section 3: Grid Details -->
+             <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:background="@drawable/bg_card_white"
+                android:padding="8dp"
+                android:layout_marginBottom="16dp">
+
+                <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2" android:layout_marginBottom="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingEnd="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_ruler" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerHeight" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                     <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_scale" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerWeight" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2" android:layout_marginBottom="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingEnd="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_wine" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerDrink" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                     <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_smoke" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerSmoke" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                 <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="horizontal" android:weightSum="2" android:layout_marginBottom="8dp">
+                    <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingEnd="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_food" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerFood" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                     <LinearLayout android:layout_width="0dp" android:layout_weight="1" android:layout_height="wrap_content" android:gravity="center_vertical" android:paddingStart="4dp">
+                        <ImageView android:layout_width="20dp" android:layout_height="20dp" android:src="@drawable/ic_run" android:layout_marginEnd="8dp" app:tint="#9E9E9E"/>
+                        <Spinner android:id="@+id/spinnerActivity" android:layout_width="match_parent" android:layout_height="40dp" android:background="@drawable/bg_otp_box"/>
+                    </LinearLayout>
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Every Body is Unique, So is Yours!"
+                    android:gravity="center"
+                    android:textColor="@color/teal_accent"
+                    android:textStyle="bold"
+                    android:textSize="12sp"
+                    android:layout_marginTop="16dp"/>
+
+            </LinearLayout>
+
+             <!-- Section 4: Photo -->
+             <LinearLayout
+                 android:layout_width="match_parent"
+                 android:layout_height="wrap_content"
+                 android:orientation="vertical"
+                 android:gravity="center"
+                 android:background="#FAFAFA"
+                 android:padding="24dp">
+
+                 <TextView
+                     android:layout_width="wrap_content"
+                     android:layout_height="wrap_content"
+                     android:text="KNOW YOUR BODYTYPE"
+                     android:textStyle="bold"
+                     android:textColor="@color/text_secondary"
+                     android:layout_marginBottom="16dp"/>
+
+                 <ImageView
+                     android:layout_width="80dp"
+                     android:layout_height="80dp"
+                     android:src="@drawable/ic_person"
+                     android:background="@drawable/bg_circle_white"
+                     android:padding="16dp"
+                     android:layout_marginBottom="16dp"/>
+
+                 <com.google.android.material.button.MaterialButton
+                     android:id="@+id/btnUpload"
+                     android:layout_width="match_parent"
+                     android:layout_height="wrap_content"
+                     android:text="UPLOAD A PHOTO TO CHECK YOUR\nBODY-TYPE"
+                     app:icon="@drawable/ic_camera"
+                     app:iconGravity="textStart"
+                     android:backgroundTint="#B2DFDB"
+                     android:textColor="@color/black"
+                     app:cornerRadius="8dp"
+                     android:paddingVertical="12dp"
+                     android:textSize="12sp"/>
+
+             </LinearLayout>
+
+
+        </LinearLayout>
+    </ScrollView>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnSubmit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="SUBMIT"
+        android:textColor="@color/white"
+        android:backgroundTint="@color/button_dark"
+        app:cornerRadius="24dp"
+        android:paddingVertical="12dp"
+        android:layout_marginTop="16dp"/>
+
+</LinearLayout>

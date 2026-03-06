@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">aavie</string>
+    <string name="or_nread_confirm_the_following_t_c"><![CDATA[OR\nRead & confirm the following T&C]]></string>
+    <string name="i_have_read_all_the_terms_conditions"><![CDATA[I have read all the Terms & Conditions]]></string>
+</resources>
